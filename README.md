@@ -1,6 +1,6 @@
-# Prerequisites
-#
-- JDK 17 
+good heavens
+#####
+- JDK 21
 - Maven 3.9 
 - MySQL 8
 
